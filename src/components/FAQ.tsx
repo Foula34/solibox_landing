@@ -16,7 +16,7 @@ const faqs: Item[] = [
   {
     question: 'Combien puis-je espérer gagner par mois ?',
     answer:
-      'Pour une installation de 3 kW avec un surplus partagé de 40 %, le revenu mensuel projeté est d’environ 30 000 GNF. C’est une estimation issue du modèle économique — elle sera affinée à partir des données réelles du premier pilote village. Le calculateur de la section Modèle économique permet de simuler votre cas.',
+      'Pour une installation d’environ 3 kWc qui partage près de 118 kWh par mois, le revenu projeté est d’environ 112 100 GNF par mois, au tarif de référence de 950 GNF/kWh. C’est une estimation issue de notre business plan, qui sera affinée avec les données réelles du pilote à Conakry. Le calculateur de la section Modèle économique permet de simuler votre cas.',
   },
   {
     question: 'Ai-je besoin d’une installation solaire existante ?',
@@ -41,7 +41,7 @@ const faqs: Item[] = [
   {
     question: 'Quel est le prix du boîtier ?',
     answer:
-      'Le boîtier prototype est proposé à 1 500 000 GNF en achat direct, ou en location-vente à environ 60 000 GNF/mois pendant 36 mois (vous conservez 100 % des revenus surplus et le boîtier devient votre propriété au terme). Pour les déploiements pilotes en village portés par une ONG, une fondation ou un programme, des modalités spécifiques sont possibles — sans apport initial, via partage de revenus.',
+      'Le boîtier SoliBox Résidentiel coûte 2 800 000 GNF, plus un abonnement de 17 000 GNF par mois qui couvre la supervision, la maintenance et la garantie. La version Pro, pour les écoles, cliniques et entreprises, coûte 6 000 000 GNF et 105 000 GNF par mois. SoliBox ne prélève aucune commission sur l’énergie partagée : vous conservez 100 % de ce que vos voisins paient. Pour les projets portés par une ONG, une fondation ou un programme, des modalités spécifiques sont possibles.',
   },
   {
     question: 'SoliBox est-il fait pour les villages ?',

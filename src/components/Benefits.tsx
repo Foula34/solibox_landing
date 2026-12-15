@@ -10,12 +10,12 @@ type Benefit = {
 
 const benefits: Benefit[] = [
   {
-    metric: '150k - 500k',
+    metric: '≈ 112 000',
     unit: 'GNF / mois',
     title: 'Un revenu mensuel régulier',
     body:
-      'Pour une installation solaire revendant son surplus à 1 à 3 voisins, le revenu net généré se situe dans cette fourchette. Les versements sont mensuels, en GNF, sans seuil minimum.',
-    source: 'Modèle économique · basé sur 1 à 3 foyers raccordés',
+      'Pour une installation d’environ 3 kWc qui partage près de 118 kWh par mois avec un à trois voisins, au tarif de référence de 950 GNF/kWh. Les versements sont mensuels, en GNF, sans seuil minimum.',
+    source: 'Business plan 2026-2029 · SoliBox Résidentiel',
   },
   {
     metric: '~1,2 t',

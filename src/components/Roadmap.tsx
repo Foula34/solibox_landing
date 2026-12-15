@@ -22,14 +22,14 @@ const phases: Phase[] = [
     date: 'Octobre 2026',
     title: 'Validation en conditions réelles',
     body:
-      'Le 27 octobre, SoliBox V0 est validé au laboratoire : mesures, commande des relais et supervision à distance. Le 30 octobre, panneaux exposés au soleil, le basculement d’une batterie à l’autre fonctionne et les deux batteries se chargent.',
+      'Le 27 octobre, SoliBox V0 est validé au laboratoire : mesures, commande des relais et supervision à distance. Le 30 octobre, panneaux exposés au soleil, le surplus d’une maison-test est bien redirigé vers la seconde, mesuré et piloté à distance.',
     status: 'done',
   },
   {
-    date: 'Prochaine étape',
+    date: 'Décembre 2026',
     title: 'Pilote chez de vrais foyers',
     body:
-      'Deux installations chez des foyers réels à Conakry, pour mesurer en usage quotidien l’énergie effectivement partagée, le revenu du producteur et la fiabilité du boîtier.',
+      'Installation des deux premiers boîtiers chez des foyers réels à Conakry, après un décalage dû aux délais de livraison des composants. Objectif : mesurer en usage quotidien l’énergie effectivement partagée, le revenu du producteur et la fiabilité du boîtier.',
     status: 'current',
   },
   {
