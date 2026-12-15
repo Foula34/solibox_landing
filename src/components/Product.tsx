@@ -14,21 +14,21 @@ const screens: Screen[] = [
   {
     label: 'Côté producteur',
     caption:
-      'Production solaire en temps réel, surplus partagé avec les voisins et revenu mensuel cumulé.',
+      'Production solaire du jour, énergie partagée avec les voisins et revenus du mois, en temps réel.',
     src: '/assets/app/producer.jpeg',
     skeleton: 'dashboard',
   },
   {
     label: 'Côté consommateur',
     caption:
-      'Consommation, foyer producteur source et coût estimé du kWh redistribué.',
+      'Énergie reçue du voisin, dépense du jour et foyer producteur raccordé.',
     src: '/assets/app/consumer.jpeg',
     skeleton: 'detail',
   },
   {
-    label: 'Versement consommateur',
+    label: 'Recharge consommateur',
     caption:
-      'Facturation mensuelle réglée en mobile money — Orange Money, MTN, ou virement bancaire.',
+      'Recharge prépayée en mobile money, par Orange Money ou MTN, au tarif de 950 GNF le kWh.',
     src: '/assets/app/payment.jpeg',
     skeleton: 'payment',
   },
