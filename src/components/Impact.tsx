@@ -82,6 +82,29 @@ export const Impact: React.FC = () => {
           </p>
         </header>
 
+        {/* Made in Conakry: wide photo of the team at the ODC Fab Lab */}
+        <figure data-reveal className="mb-24 lg:mb-28">
+          <div className="relative aspect-[3/2] sm:aspect-[16/9] bg-mist dark:bg-ink-800 overflow-hidden">
+            <img
+              src="/assets/equipe/fablab-conakry.jpg"
+              alt="Membres de l'équipe SoliBox au Fab Lab de l'Orange Digital Center à Conakry"
+              loading="lazy"
+              className="w-full h-full object-cover object-center"
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).style.display = 'none';
+              }}
+            />
+          </div>
+          <figcaption className="mt-4 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-2">
+            <span className="font-display font-medium text-xl sm:text-2xl text-ink-900 dark:text-paper">
+              Conçu et assemblé à Conakry.
+            </span>
+            <span className="text-[10px] uppercase tracking-eyebrow text-ink-500 dark:text-ink-400">
+              Fab Lab · Orange Digital Center · Conakry
+            </span>
+          </figcaption>
+        </figure>
+
         {/* Goals — 3 columns with status badge */}
         <ul className="grid grid-cols-1 md:grid-cols-3 grid-divide mb-24 lg:mb-28">
           {goals.map((g) => (
